@@ -1,3 +1,7 @@
+# Notice
+
+This project has been archived. It is riddled with security vulnerabilities, so please do not use it unless you fix them...
+
 # OmoiOmoi Transcripts
 
 A solution for storing and viewing transcripts from [Jitsi Meet](https://github.com/jitsi/jitsi-meet). Provides an 
